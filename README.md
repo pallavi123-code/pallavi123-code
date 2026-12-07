@@ -1,4 +1,6 @@
-👋 Hi, I'm Pallavi Vallam!
+<h1 align="center">👋 HI THERE!</h1>
+<h1 align="center">I'm Pallavi Vallam</h1>
+<h3 align="center">Aspiring AI/ML Engineer | Python Developer</h3>
 
 Aspiring AI/ML Engineer | Python Developer | Technology Enthusiast
 
