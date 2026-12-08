@@ -26,6 +26,7 @@ Programming Languages
 - Python
 - SQL
 - Data Structures
+- Basics of HTML,CSS & JS
 
 Python Libraries
 
